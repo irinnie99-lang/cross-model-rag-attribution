@@ -1,0 +1,12 @@
+[
+  {"query_id": 4133, "document_ids": [0, 1, 2, 3, 4, 5], "sentences": [{"sentence_id": 1, "gemini": [0], "proxy": [0]}, {"sentence_id": 2, "gemini": [0], "proxy": [0]}]},
+  {"query_id": 517, "document_ids": [1, 2], "sentences": [{"sentence_id": 1, "gemini": [1, 2], "proxy": [2, 1]}]},
+  {"query_id": 3290, "document_ids": [1], "sentences": [{"sentence_id": 1, "gemini": [1], "proxy": [1]}]},
+  {"query_id": 1457, "document_ids": [1, 2, 3, 4, 5, 6], "sentences": [{"sentence_id": 1, "gemini": [1, 3, 4, 6], "proxy": [5]}]},
+  {"query_id": 1253, "document_ids": [1, 2, 3], "sentences": [{"sentence_id": 1, "gemini": [1, 2, 3], "proxy": [3]}]},
+  {"query_id": 1113, "document_ids": [1, 2], "sentences": [{"sentence_id": 1, "gemini": [1, 2], "proxy": [1]}]},
+  {"query_id": 658, "document_ids": [1, 2, 3], "sentences": [{"sentence_id": 1, "gemini": [3], "proxy": [3]}]},
+  {"query_id": 470, "document_ids": [1, 2], "sentences": [{"sentence_id": 1, "gemini": [1, 2], "proxy": [1]}]},
+  {"query_id": 4346, "document_ids": [0], "sentences": [{"sentence_id": 1, "gemini": [0], "proxy": [0]}]},
+  {"query_id": 1986, "document_ids": [1, 2, 3], "sentences": [{"sentence_id": 1, "gemini": [1, 2], "proxy": [1, 3, 2]}]}
+]

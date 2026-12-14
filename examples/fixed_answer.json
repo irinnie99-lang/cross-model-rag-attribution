@@ -1,0 +1,28 @@
+{
+  "question": "When and where will the Willow reading group meet?",
+  "documents": [
+    {
+      "idx": 0,
+      "text": "The Willow reading group moved its Thursday meeting to Room 17."
+    },
+    {
+      "idx": 1,
+      "text": "The Willow reading group meets at 6 pm on Thursdays."
+    },
+    {
+      "idx": 2,
+      "text": "The Thursday chess club meets in Room 12 at 5 pm."
+    }
+  ],
+  "fixed_answer": "The Willow reading group meets on Thursday at 6 pm . It will meet in Room 17 .",
+  "units": [
+    {
+      "start": 0,
+      "end": 52
+    },
+    {
+      "start": 53,
+      "end": 78
+    }
+  ]
+}
